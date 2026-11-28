@@ -1,0 +1,4 @@
+openai-whisper>=20231117
+imageio-ffmpeg>=0.5.1
+deep-translator>=1.11.4
+edge-tts>=6.1.9

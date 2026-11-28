@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# App local state / tools
+.ffmpeg_shim/
+.subtitle_creator.json
+
+# Media outputs and working files
+*.wav
+*.bak
+*.tmp.mp4
+*.latam_*.mp4
+*.original.srt
+*.es-LATAM.srt
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,21 @@
+---
+description: "Convenciones del proyecto Traductor (subtítulos + doblaje LatAm)"
+alwaysApply: true
+---
+
+# Traductor — convenciones del proyecto
+
+Stack: Python + Tkinter GUI (`subtitle_creator.py`), Whisper (`video_to_srt.py`),
+traducción LatAm (`srt_translate.py`), doblaje Edge-TTS (`dub_video.py`).
+
+## Reglas locales
+
+- Seguir WADF Core v2.0 (prioridad: seguridad > corrección > estabilidad > simplicidad).
+- Cambio mínimo: no reescribir módulos enteros por mejoras cosméticas.
+- Validar rutas de usuario con `pathsafety.py` antes de FFmpeg/Whisper/TTS.
+- No hardcodear API keys; usar variables de entorno (`OPENAI_API_KEY` opcional).
+- Errores al usuario: mensajes claros vía `user_facing_error`, sin dumps enormes.
+- Lanzar la GUI con `Crear_Subtitulos.bat` (`pythonw`) para no dejar CMD abierto.
+- Subprocesos FFmpeg en Windows: usar `winproc.hidden_run` / patch no-console.
+- Antes de sobrescribir videos (`modify_original`), conservar respaldo `.bak`.
+- No commitear media generada (`.wav`, `.bak`, salidas latam) ni secretos.
